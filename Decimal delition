@@ -1,0 +1,5 @@
+y=float(input())
+if y-(int(y))>=0.5:
+    print(int(y+1))
+else:
+    print(int(y))
